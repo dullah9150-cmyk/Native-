@@ -1,0 +1,109 @@
+/* SECTION TITLE */
+.section-title {
+  color: #2f5f4f;
+  font-weight: 600;
+}
+
+/* BUTTONS */
+.green-btn {
+  background: #2f5f4f;
+  color: #fff;
+  border: none;
+}
+
+.green-outline-btn {
+  border: 1px solid #2f5f4f;
+  color: #2f5f4f;
+}
+
+/* STORY CARD BASE */
+.story-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* FORCE AntD Image to fill card */
+.story-card .ant-image,
+.story-card .ant-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* CARD HEIGHTS (EXACT) */
+.story-card.large {
+  height: 340px;
+}
+
+.story-card.small {
+  height: 220px;
+}
+
+.story-card.medium {
+  height: 240px;
+}
+
+.story-card.wide {
+  height: 320px;
+}
+
+/* OVERLAY CONTENT */
+.overlay {
+  position: absolute;
+  inset: 0;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+/* DARK OVERLAY */
+.overlay.dark {
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.7),
+    rgba(0, 0, 0, 0)
+  );
+  color: #fff;
+}
+
+/* LIGHT OVERLAY */
+.overlay.light {
+  background: rgba(255, 255, 255, 0.92);
+  color: #333;
+  border-radius: 12px;
+  margin: 14px;
+  justify-content: center;
+}
+
+/* TAG */
+.tag {
+  display: inline-block;
+  background: #e6f4ea;
+  color: #2f5f4f;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 6px;
+  width: fit-content;
+}
+
+/* CTA CARD */
+.cta-card {
+  height: 240px;
+  background: #2f5f4f;
+  color: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cta-btn {
+  background: #fff;
+  color: #2f5f4f;
+  border: none;
+  width: fit-content;
+}

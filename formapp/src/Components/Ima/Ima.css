@@ -1,0 +1,78 @@
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2f5d50;
+}
+
+.topic-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.topic-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.topic-card.large img {
+  height: 320px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(to top, rgba(0,0,0,.65), transparent);
+}
+.column-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2f5d50;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.column-text.small {
+  font-size: 14px;
+  font-weight: 400;
+  color: #555;
+} 
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 18px;
+  color: #fff;
+
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.65),
+    rgba(0, 0, 0, 0)
+  );
+}
+
+/* Left text */
+.overlay-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Right arrow */
+.overlay-arrow {
+  font-size: 18px;
+}

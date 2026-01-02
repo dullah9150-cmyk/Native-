@@ -1,0 +1,94 @@
+{
+  "food": [
+    {
+      "id": 1,
+      "name": "Briyani",
+      "description": "Authentic Hyderabadi Briyani",
+      "image": "/Assets/idly1.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Idly Sambar",
+      "description": "Soft Idly with Spicy Sambar",
+      "image": "/Assets/idly2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Special Briyani",
+      "description": "Chef Special Briyani with Extra Spices",
+      "image": "/Assets/idly3.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Paneer Butter Masala",
+      "description": "Creamy Paneer with Rich Tomato Gravy",
+      "image": "/Assets/idly4.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Masala Dosa",
+      "description": "Crispy Dosa with Spicy Potato Filling",
+      "image": "/Assets/idly5.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Chicken 65",
+      "description": "Crispy Fried Chicken Spicy Style",
+      "image": "/Assets/idly6.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Veg Pulao",
+      "description": "Fragrant Rice with Mixed Vegetables",
+      "image": "/Assets/idly1.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Mutton Curry",
+      "description": "Slow Cooked Spicy Mutton Curry",
+      "image": "/Assets/idly10.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Samosa",
+      "description": "Crispy Triangular Snack with Potato Filling",
+      "image": "/Assets/idly8.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Gulab Jamun",
+      "description": "Sweet Soft Balls in Sugar Syrup",
+      "image":"/Assets/idly10.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Chicken Tikka",
+      "description": "Tender Spiced Chicken Pieces",
+      "image": "/Assets/idly11.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Dhokla",
+      "description": "Soft Steamed Savory Cake",
+      "image": "/Assets/idly5.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Veg Manchurian",
+      "description": "Crispy Veg Balls in Tangy Sauce",
+      "image": "/Assets/idly3.jpg" 
+    },
+    {
+      "id": 14,
+      "name": "Fish Curry",
+      "description": "Spicy and Tangy Fish Curry",
+      "image": "/Assets/idly11.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Lassi",
+      "description": "Refreshing Sweet Yogurt Drink",
+      "image": "/Assets/idly7.jpg"
+    }
+  ]
+}
